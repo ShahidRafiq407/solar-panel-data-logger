@@ -1,0 +1,5 @@
+Arduino core (Wire, SPI, SD)
+Adafruit DHT sensor library
+DallasTemperature
+OneWire
+RTClib

@@ -18,6 +18,17 @@ flowchart TD
 - Firmware variants collect calibrated voltage and current measurements alongside panel and coolant temperatures.
 - An RTC timestamps the readings as they are written to SD storage.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| Arduino-family controller | Acquires and logs readings | Board model unspecified in selected source revision |
+| Voltage and current measurement channels | Acquire conditioned panel readings | Separate ADC channels |
+| DHT11 | Measures the surrounding conditions | Digital data interface |
+| DS18B20 probes | Measure temperatures on the shared bus | OneWire interface |
+| DS3231 RTC and SD card interface | Timestamp and store readings | RTC plus SPI-connected SD interface |
+| Pump relay command | Represents the scheduled control request | Controller logic output |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -42,3 +53,17 @@ flowchart TD
 ## Source files
 
 - [source/firmware/four-temperature-relay-logger.cpp](source/firmware/four-temperature-relay-logger.cpp)
+- [source/firmware/four_temperature_logger/dependencies.txt](source/firmware/four_temperature_logger/dependencies.txt)
+- [source/firmware/four_temperature_logger/four_temperature_logger.ino](source/firmware/four_temperature_logger/four_temperature_logger.ino)
+
+## Release notes
+
+- This Arduino sketch is based on the four-temperature relay logger revision. It reports scheduled pump requests over serial with the pump output kept at high impedance.
+
+## Project images
+
+![Physical front-cooling PV test setup shown in the original project paper.](assets/images/solar-panel-field-setup.webp)
+*Physical front-cooling PV test setup shown in the original project paper.*
+
+![Original project block diagram for the solar data logger.](assets/logger-block-diagram.webp)
+*Original project block diagram for the solar data logger.*
