@@ -2,7 +2,7 @@
 
 Solar test instrumentation that records electrical and temperature readings and supports scheduled pump relay control.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Solar Panel Data Logger and Pump Control guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/solar-panel-data-logger-and-pump-control/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Solar Panel Data Logger and Pump Control guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/solar-panel-data-logger/).
 
 **Stage** · Firmware prototype
 
