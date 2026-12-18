@@ -2,6 +2,8 @@
 
 Solar test instrumentation that records electrical and temperature readings and supports scheduled pump relay control.
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Solar Panel Data Logger and Pump Control guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/solar-panel-data-logger-and-pump-control/).
+
 **Stage** · Firmware prototype
 
 ## System overview
@@ -67,3 +69,7 @@ flowchart TD
 
 ![Original project block diagram for the solar data logger.](assets/logger-block-diagram.webp)
 *Original project block diagram for the solar data logger.*
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
